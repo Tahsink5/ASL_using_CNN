@@ -1,4 +1,6 @@
                  American Sign Language (ASL) Alphabet Recognition Using CNN
+
+<img width="775" height="702" alt="Screenshot 2026-12-12 205554" src="https://github.com/user-attachments/assets/9e31a6c6-e568-4dcb-9147-1ebe0070bda1" />                 
                  
 Overview:
 This project implements an American Sign Language (ASL) Alphabet Recognition System using Convolutional Neural Networks (CNNs). The model classifies hand gesture images into 29 classes, including A-Z, DEL, SPACE, and NOTHING. It also supports real-time recognition using a webcam and OpenCV.
