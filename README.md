@@ -5,12 +5,19 @@ This project implements an American Sign Language (ASL) Alphabet Recognition Sys
 
 Technologies Used:
 •	Python
+
 •	TensorFlow
+
 •	Keras
+
 •	OpenCV
+
 •	NumPy
+
 •	Matplotlib
+
 •	Scikit-Learn
+
 •	Jupyter Notebook
 
 Dataset:
@@ -19,18 +26,28 @@ https://www.kaggle.com/datasets/grassknoted/asl-alphabet
 
 Dataset Statistics:
 Parameter	Value
+
 Classes	29
+
 Images per Class	200
+
 Total Images	5,800
+
 Training Images	4,640
+
 Validation Images	1,160
+
 Classes include A-Z along with del, space, and nothing.
 
 Data Preprocessing:
 •	Image resizing (128 × 128)
+
 •	Pixel normalization
+
 •	Data augmentation
+
 •	Dataset batching
+
 •	Train-validation split
 
 Augmentation Techniques:
@@ -42,11 +59,17 @@ RandomContrast(0.1)
 Model Architecture:
 The CNN model consists of:
 •	Conv2D
+
 •	BatchNormalization
+
 •	MaxPooling2D
+
 •	GlobalAveragePooling2D
+
 •	Dense Layers
+
 •	Dropout
+
 •	Softmax Output Layer
 
 Model Parameters:
