@@ -4,6 +4,7 @@ Overview:
 This project implements an American Sign Language (ASL) Alphabet Recognition System using Convolutional Neural Networks (CNNs). The model classifies hand gesture images into 29 classes, including A-Z, DEL, SPACE, and NOTHING. It also supports real-time recognition using a webcam and OpenCV.
 
 Technologies Used:
+
 •	Python
 
 •	TensorFlow
@@ -25,6 +26,7 @@ Dataset: ASL Alphabet Dataset (Kaggle)
 https://www.kaggle.com/datasets/grassknoted/asl-alphabet
 
 Dataset Statistics:
+
 Parameter	Value
 
 Classes	29
@@ -41,13 +43,9 @@ Classes include A-Z along with del, space, and nothing.
 
 Data Preprocessing:
 •	Image resizing (128 × 128)
-
 •	Pixel normalization
-
 •	Data augmentation
-
 •	Dataset batching
-
 •	Train-validation split
 
 Augmentation Techniques:
@@ -57,7 +55,9 @@ RandomZoom(0.1)
 RandomContrast(0.1)
 
 Model Architecture:
+
 The CNN model consists of:
+
 •	Conv2D
 
 •	BatchNormalization
@@ -102,12 +102,19 @@ P.jpg	P	100.00%
 Z.jpg	Z	73.76%
 
 Real-Time Webcam Recognition:
+
 The trained model is integrated with OpenCV for live ASL gesture recognition.
+
 Features:
+
 •	Live webcam input
+
 •	Region of Interest (ROI) detection
+
 •	Real-time prediction
+
 •	Confidence score display
+
 •	Automatic image capture
 
 Project Structure:
