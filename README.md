@@ -1,10 +1,9 @@
                  American Sign Language (ASL) Alphabet Recognition Using CNN
                  
-Overview
-
+Overview:
 This project implements an American Sign Language (ASL) Alphabet Recognition System using Convolutional Neural Networks (CNNs). The model classifies hand gesture images into 29 classes, including A-Z, DEL, SPACE, and NOTHING. It also supports real-time recognition using a webcam and OpenCV.
-Technologies Used
 
+Technologies Used:
 •	Python
 •	TensorFlow
 •	Keras
@@ -14,13 +13,11 @@ Technologies Used
 •	Scikit-Learn
 •	Jupyter Notebook
 
-Dataset
-
+Dataset:
 Dataset: ASL Alphabet Dataset (Kaggle)
 https://www.kaggle.com/datasets/grassknoted/asl-alphabet
 
-Dataset Statistics
-
+Dataset Statistics:
 Parameter	Value
 Classes	29
 Images per Class	200
@@ -29,23 +26,20 @@ Training Images	4,640
 Validation Images	1,160
 Classes include A-Z along with del, space, and nothing.
 
-Data Preprocessing
-
+Data Preprocessing:
 •	Image resizing (128 × 128)
 •	Pixel normalization
 •	Data augmentation
 •	Dataset batching
 •	Train-validation split
 
-Augmentation Techniques
-
+Augmentation Techniques:
 RandomFlip("horizontal")
 RandomRotation(0.1)
 RandomZoom(0.1)
 RandomContrast(0.1)
 
-Model Architecture
-
+Model Architecture:
 The CNN model consists of:
 •	Conv2D
 •	BatchNormalization
@@ -55,8 +49,7 @@ The CNN model consists of:
 •	Dropout
 •	Softmax Output Layer
 
-Model Parameters
-
+Model Parameters:
 Parameter	Count
 Total Parameters	492,765
 Trainable Parameters	491,805
@@ -69,16 +62,14 @@ Epochs	15
 Optimizer	Adam
 Loss Function	Sparse Categorical Crossentropy
 
-Results
-
+Results:
 Metric	Value
 Training Accuracy	78.21%
 Validation Accuracy	88.53%
 Training Loss	~0.60
 Validation Loss	~0.40
 
-Sample Predictions
-
+Sample Predictions:
 Image	Predicted Class	Confidence
 A.jpg	A	69.13%
 B.jpg	B	95.87%
@@ -87,8 +78,7 @@ D.jpg	D	99.93%
 P.jpg	P	100.00%
 Z.jpg	Z	73.76%
 
-Real-Time Webcam Recognition
-
+Real-Time Webcam Recognition:
 The trained model is integrated with OpenCV for live ASL gesture recognition.
 Features:
 •	Live webcam input
@@ -97,8 +87,7 @@ Features:
 •	Confidence score display
 •	Automatic image capture
 
-Project Structure
-
+Project Structure:
 ASL_Alphabet_CNN_Project/
 │
 ├── ASL_Alphabet_CNN_Project.ipynb
@@ -118,8 +107,7 @@ ASL_Alphabet_CNN_Project/
 ├── loss_graph.png
 └── captured_images/
 
-Usage
-
+Usage:
 Train the Model
 python train.py
 Predict from Image
@@ -127,8 +115,7 @@ python predict.py
 Screenshot Prediction
 python screenshot_predict.py
 
-Webcam Prediction
-
+Webcam Prediction:
 python webcam_predict.py
 
 Advantages
@@ -139,14 +126,12 @@ Advantages
 •	Easy deployment
 •	Supports image and webcam-based predictions
 
-Limitations
-
+Limitations:
 •	Supports only static ASL gestures
 •	Performance depends on image quality and lighting
 •	Limited to ASL alphabet recognition
 
-Future Improvements
-
+Future Improvements:
 •	Transfer Learning (MobileNetV2, ResNet)
 •	Mobile application deployment
 •	Dynamic gesture recognition
@@ -154,8 +139,7 @@ Future Improvements
 •	Voice-enabled translation
 •	Sentence generation from recognized signs
 
-Conclusion
-
+Conclusion:
 The project successfully demonstrates ASL alphabet recognition using CNNs, achieving 88.53% validation accuracy on a balanced dataset of 5,800 images. The system performs well on unseen images and supports real-time webcam-based gesture recognition, making it a strong foundation for assistive communication applications.
 
 
